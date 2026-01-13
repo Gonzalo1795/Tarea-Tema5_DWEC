@@ -1,0 +1,147 @@
+/* --- Estilos Generales --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    background-image: url('../images/fondo.png'); /* Ajusta la ruta si es necesario */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff;
+    font-family: 'Cormorant Garamond', serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+h1, h2, h3 { 
+    font-family: 'Cinzel', serif; 
+    color: #C8A46B;
+    margin-bottom: 5px;
+}
+
+/* --- Layout Superior --- */
+.zona-superior {
+    display: grid;
+    grid-template-columns: 250px 1fr 300px;
+    gap: 20px;
+    padding: 20px;
+    height: 65vh;
+}
+
+#panel-izquierdo, #panel-derecho {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.salas-existentes, .sala-actual, #tarjeta-personaje, #inventario {
+    background: rgba(138, 96, 56, 0.8);
+    border: 2px solid #4B2E14;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+/* --- Visualización del Juego --- */
+.zona-juego {
+    border: 4px double #8A6038;
+    background: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.imagen-sala {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#escenario-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* El enemigo aparece flotando en el centro */
+#enemigo-img {
+    position: absolute;
+    max-height: 70%;
+    z-index: 10;
+    filter: drop-shadow(0 0 10px rgba(0,0,0,0.8));
+    bottom: 10%;
+}
+
+/* --- Panel de Personaje --- */
+#imagen-personaje img {
+    width: 120px;
+    border: 2px solid #C8A46B;
+    border-radius: 50%;
+    margin: 10px auto;
+    display: block;
+}
+
+#inventario img {
+    height: 40px;
+    margin-right: 5px;
+}
+
+/* --- Zona Inferior (Logs y Controles) --- */
+.zona-inferior {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 20px;
+    height: 30vh;
+    padding: 0 20px 20px 20px;
+}
+
+#room-output {
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid #8A6038;
+    padding: 20px;
+    overflow-y: auto;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+#controles {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#botones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+#botones button {
+    background: #8A6038;
+    border: 1px solid #4B2E14;
+    color: #F7F3E8;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#botones button:hover {
+    background: #C8A46B;
+    color: #222;
+}
+
+#cursor img {
+    height: 120px;
+}

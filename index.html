@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juego Medieval - Vala-reth</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="contenedor">
+        <div class="zona-superior">
+            <aside id="panel-izquierdo">
+                <section class="salas-existentes">
+                    <h3>Mapa</h3>
+                    <p></p>Usa los controles inferiores para viajar</p>
+                </section>
+                <section class="sala-actual">
+                    <h3>Ubicación</h3>
+                    <p id="nombre-sala"></p>
+                </section>
+            </aside>
+
+            <main class="zona-juego">
+                <div class="imagen-sala">
+                    <img id="escenario-img" src="" alt="Escenario" /> 
+                    <img id="enemigo-img" src="" alt="Enemigo" style="display:none;">
+                </div>
+            </main>
+
+            <section id="panel-derecho">
+                <div id="tarjeta-personaje">
+                    <p><strong>Nombre:</strong> <span id="stat-name">Vala-reth</span></p>
+                    <p><strong>Fuerza:</strong> <span id="stat-strength">12</span></p>
+                    <p><strong>Defensa:</strong> <span id="stat-defense">8</span></p>
+                    <p><strong>Vida:</strong> <span id="stat-health">30</span></p>
+                    <p><strong>Oro:</strong> <span id="stat-gold">10</span></p>
+                </div>
+                <div id="imagen-personaje">
+                    <img src="./assets/images/personaje.png" alt="Vala-reth" />
+                </div>
+                <div id="inventario">
+                    <h3>Inventario</h3>
+                    <div id="items">
+                        <img src="./assets/images/Armadura.png" alt="Peto" />
+                        <img src="./assets/images/Espada.png" alt="Espada" />
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="zona-inferior">
+            <div id="room-output">
+                <p>Cargando aventura...</p>
+            </div>
+
+            <div id="controles">
+                <div id="botones">
+                    <button id="btn-norte">Ir al Norte</button>
+                    <button id="btn-sur">Ir al Sur</button>
+                    <button id="btn-este">Ir al Este</button>
+                    <button id="btn-oeste">Ir al Oeste</button>
+                    <button id="btn-buscar-oro">Buscar Oro</button>
+                    <button id="btn-tienda">Tienda</button>
+                </div>
+      
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
